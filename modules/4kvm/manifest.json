@@ -1,0 +1,23 @@
+{
+  "adult": false,
+  "aliases": [],
+  "api": 1,
+  "baseUrl": "https://www.4kvm.net",
+  "capabilities": [
+    "search",
+    "recommendations"
+  ],
+  "description": "4K影视：4K 电影、电视剧、动漫、综艺，分类、搜索、详情与播放（由 WeBox 模块移植，WASM 播放签名已用纯 JS 重写）",
+  "hosts": [
+    "4kvm.net",
+    "www.4kvm.net",
+    "4kvm.staticimgjs.org",
+    "gimg0.baidu.com",
+    "yun2.jiexicn.top",
+    "oss.douyinbit.com"
+  ],
+  "id": "4kvm",
+  "name": "4K影视",
+  "runtime": "js",
+  "version": "1.0.0"
+}
