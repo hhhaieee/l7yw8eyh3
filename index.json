@@ -112,6 +112,48 @@
         "manifest.json": "6a846bcb45bcbd3b7f96354f6c1fcd36d4e8404bfa354adeef62556d52c3bacd",
         "main.js": "a9856f972bacb2aaf74ba4a2ef735e1822db18453d2bfbaf294022a3bec80be5"
       }
+    },
+    {
+      "id": "chaoliu",
+      "name": "潮流AV",
+      "version": "1.11",
+      "description": "分类视频 · 10分区 · 搜索 · 主演阵容与演员作品 · 多分区轮转刷剧",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/lysen7g7",
+      "tag": "v1.11",
+      "sha256": {
+        "manifest.json": "95a6ef6dff58106ff1743933731580a0d0ff791b924b798e00387279d2e50eca",
+        "main.js": "0de256bed7c7e4470d084f44e67490b9d4f0f0e2e535af60b6602544b9798c5c"
+      }
+    },
+    {
+      "id": "xingbazy",
+      "name": "杏吧资源",
+      "version": "1.0.445",
+      "description": "MacCMS资源 · 列表/详情/搜索 · 主演阵容与演员作品 · 沉浸刷剧",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/zzgqnqdm",
+      "tag": "v1.0.445",
+      "sha256": {
+        "manifest.json": "b3f55844d05ca47c693ba1260f28197870bd850ffb62b0c2852459b03a5749d3",
+        "main.js": "e5fe3862ecd92e042d3a2617728e96509c1965165efc485c9f7332974a43c52d"
+      }
+    },
+    {
+      "id": "yeshe",
+      "name": "夜社短剧",
+      "version": "1.0.401",
+      "description": "短剧/AV · 分类浏览 · 搜索 · 主演阵容与演员作品 · 多题材轮转刷剧",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l5nemppw",
+      "tag": "v1.0.401",
+      "sha256": {
+        "manifest.json": "3e230b9320959bb53c3dc5d75efe5ed0619bed97d18e75fd75806386d7c28899",
+        "main.js": "6a9c2fbb6d99f4512c6a1de37b0bfb8663236c3d74630382e08db53f41b9df28"
+      }
     }
   ]
 }
