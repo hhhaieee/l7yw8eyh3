@@ -439,6 +439,21 @@
         "main.js": "f14bd4bffcfbc24cf259de527e7fb2e0da3aaaa86f75ae3eed0de5575a1a1dc1",
         "manifest.json": "d90efd95958760d8ab9d935a0f249e49f72625c8a475d5d584fa3a7028a54829"
       }
+    },
+    {
+      "id": "mutefun",
+      "name": "MuteFun動漫",
+      "version": "1.0.424",
+      "description": "MuteFun動漫（www.mutedm.com / www.2kdm.com）：日漫／美漫／特攝／日劇／今日更新／新片上線／週期表分類、詳情選集、首選線路 MP4/HLS 直連播放",
+      "api": 1,
+      "adult": false,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/mutefun",
+      "sha256": {
+        "main.js": "bebcf9d1607d9f79dc780681c011b2277472138351d41c6ebe9222693ec310ed",
+        "manifest.json": "a662150b37b783332ffbb29760d33a85249e0e332056909b8ed9db9180b10425"
+      }
     }
   ]
 }
