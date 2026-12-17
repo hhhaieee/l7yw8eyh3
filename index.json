@@ -574,6 +574,21 @@
         "main.js": "2e8d8c5c6be08083617ee4ffa1390de7ddbd881bade5e71b5caadc66fe56ff01",
         "manifest.json": "b7aa0b2cc1f627c9af289829cfd34e3f7b5781709b3ef8babae506e5b3061dd5"
       }
+    },
+    {
+      "id": "thdh",
+      "name": "探花视频",
+      "version": "1.0.174",
+      "description": "探花视频（thdh.cc 系）模組：精品国产／日韩／综合及子分類、排序／字母／年份篩選、搜尋建議與 CDN 多線路 HLS 播放",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/thdh",
+      "sha256": {
+        "main.js": "0a382d99b4d3864c798c68b23074bfb6c72d36c4ba00da1fc60bb872d5105ae3",
+        "manifest.json": "da66e47483120a27a499b5927c6af6d75018bf7189420f8057a570d9e298bcad"
+      }
     }
   ]
 }
