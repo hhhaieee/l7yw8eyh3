@@ -229,6 +229,21 @@
         "main.js": "317cc53266d1493b510e6d37cfd255a88e552224a469e0b96d41a8bfa21dc62e",
         "manifest.json": "a08630adbd41b4856b251aa1f5588bbe5d8087147c823c75a70f176d5f8ab2d4"
       }
+    },
+    {
+      "id": "huangguoai",
+      "name": "黄果 AI",
+      "version": "1.0.2",
+      "description": "AI 短剧",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/huangguoai",
+      "sha256": {
+        "main.js": "7ed6ee4cfe44126eb7fa7a4be7fcb50f0ed62f7e8033db8b239ddcc5674830ac",
+        "manifest.json": "a73abca26459c57fc6221b0285b6552240a7e6a24d409d07a0174ded325fb44f"
+      }
     }
   ]
 }
