@@ -1,0 +1,32 @@
+{
+  "id": "91baoliao",
+  "name": "91爆料·吃瓜",
+  "version": "1.0.0",
+  "description": "吃瓜图文视频 · 18 分类 · 搜索 · 发布页自动换线 · 封面解密",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "*.yixuiyyj.cc",
+    "yixuiyyj.cc",
+    "*.cvcmneja.cc",
+    "cvcmneja.cc",
+    "d3hw80p8c34pat.cloudfront.net",
+    "jybl26.com",
+    "pic.hdhwqx.cn",
+    "*.udhhzr.cn",
+    "udhhzr.cn",
+    "*.oolrvd.cn",
+    "oolrvd.cn"
+  ],
+  "capabilities": [
+    "search",
+    "cover"
+  ],
+  "aliases": [
+    "abandon.yixuiyyj.cc"
+  ],
+  "baseUrl": "https://abandon.yixuiyyj.cc",
+  "allowEmptyCatalog": true,
+  "noHostRotation": true
+}
