@@ -1,0 +1,19 @@
+{
+  "id": "lvguo",
+  "name": "绿果短剧",
+  "version": "1.0.4",
+  "description": "绿果短剧：7 分类，播放走 CDN 按集 id 直取绕开会员限制，付费剧卡片与详情均有标注",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "www.lvguodj.com",
+    "lvguodj.com",
+    "cdn.lvguodj.com",
+    "*.lvguodj.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "baseUrl": "https://www.lvguodj.com"
+}
