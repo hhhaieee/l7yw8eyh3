@@ -259,6 +259,21 @@
         "main.js": "3e7ee35d2fe637f3724de0272ecc7b14f6dd9da375b2c934cd67f9fe8743ce95",
         "manifest.json": "d7ce13e6ec95901ee7b43319682efa09a3df029fef163ae1e7ad5f47c6f8171f"
       }
+    },
+    {
+      "id": "huadu",
+      "name": "花都影视",
+      "version": "1.0.440",
+      "description": "花都影视 · 分类视频 · 在线搜索 · 推荐与同番号版本",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/huadu",
+      "sha256": {
+        "main.js": "00ed2df11d092658278a89ea0f0d8c09712b7de0dd7ff825957f2bba26e2755e",
+        "manifest.json": "34f0f05053483bca5db423deb5bc5bc5f44ae01a986d29fee4860734cf3c04ed"
+      }
     }
   ]
 }
