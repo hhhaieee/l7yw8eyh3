@@ -499,6 +499,21 @@
         "main.js": "6862bbf55c47289b0a561b7b82d4615cbbe2257c4c4f3121d885d0fd1cec39b5",
         "manifest.json": "f7a9eaece71ea279f5eb0b009aa275c85bea0f53ff61131cc38829b2b851c006"
       }
+    },
+    {
+      "id": "huangju",
+      "name": "剧果",
+      "version": "1.0.1",
+      "description": "热门 · 最新 · 分类短剧",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/huangju",
+      "sha256": {
+        "main.js": "33dd8316c42f3e0fb34b189c50a6414e983a4b7b4cbe05bbbc8f24d20d6bff5b",
+        "manifest.json": "6a0b6e6a0876be2585a3f165d16b38209794029fa799482e283d7650117c36bf"
+      }
     }
   ]
 }
