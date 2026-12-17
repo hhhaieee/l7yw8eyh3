@@ -1,0 +1,13 @@
+{
+  "id": "fanqe",
+  "name": "番茄影视",
+  "version": "1.0.0",
+  "description": "番茄酱影视，线路走站点自带的番茄播放接口换取直连地址",
+  "runtime": "js",
+  "api": 1,
+  "adult": false,
+  "hosts": ["fanqe.cc", "www.fanqe.cc"],
+  "baseUrl": "https://fanqe.cc",
+  "capabilities": ["search"],
+  "aliases": ["番茄酱"]
+}
