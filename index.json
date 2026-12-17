@@ -544,6 +544,21 @@
         "main.js": "052061db6bbfc34d9f82a37d853b86a5bad14ac8932450fcccec38a953febf53",
         "manifest.json": "afec18b71b36cc1eb17458c1ea5d95e826c0f4a205729b4788773d9d6e6765a5"
       }
+    },
+    {
+      "id": "xykk",
+      "name": "小鴨看看",
+      "version": "1.0.246",
+      "description": "小鴨看看影視站适配（電影／電視劇／動漫／綜藝／短劇），含分類、篩選、搜索與多線路播放解析",
+      "api": 1,
+      "adult": false,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/xykk",
+      "sha256": {
+        "main.js": "9738cf1571547e4d018d2e55231daf970226614b6b9aaacf0fbaf000719b0e58",
+        "manifest.json": "008e0a30a6bef69bcb8e891ef88e0b8a94fef2438e9aa79409e6bb760eac711b"
+      }
     }
   ]
 }
