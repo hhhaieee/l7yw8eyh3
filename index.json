@@ -454,6 +454,21 @@
         "main.js": "bebcf9d1607d9f79dc780681c011b2277472138351d41c6ebe9222693ec310ed",
         "manifest.json": "a662150b37b783332ffbb29760d33a85249e0e332056909b8ed9db9180b10425"
       }
+    },
+    {
+      "id": "tubesafari",
+      "name": "TubeSafari",
+      "version": "1.0.220",
+      "description": "TubeSafari 綜合成人影片搜尋：熱門與站方分類瀏覽、排序篩選、搜尋聯想、推薦，常見來源（xHamster／TXXX／XVideos／PornHub）原生播放",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/tubesafari",
+      "sha256": {
+        "main.js": "e980b6c294f60cde438ba9b9a7e66718a67fd683807252c5e0806dceda6852fc",
+        "manifest.json": "6c60ebfe009184c166cb47680dd0036ce69bb68985fa6ca494e71bc5aa713d63"
+      }
     }
   ]
 }
