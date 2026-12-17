@@ -274,6 +274,21 @@
         "main.js": "00ed2df11d092658278a89ea0f0d8c09712b7de0dd7ff825957f2bba26e2755e",
         "manifest.json": "34f0f05053483bca5db423deb5bc5bc5f44ae01a986d29fee4860734cf3c04ed"
       }
+    },
+    {
+      "id": "selive",
+      "name": "色live",
+      "version": "1.0.113",
+      "description": "130 個直播平台聚合 · 房間即時列表 · 直接播 FLV 直播流",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/selive",
+      "sha256": {
+        "main.js": "bead7f2c061cdf455640aa4c0d4e286cd55e778a7d63972fa948896751fc00da",
+        "manifest.json": "9aa97161ab525c5f7ae853a30387af1fa23bc64fff9f7a17a284ca2fd444058c"
+      }
     }
   ]
 }
