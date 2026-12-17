@@ -484,6 +484,21 @@
         "main.js": "e980b6c294f60cde438ba9b9a7e66718a67fd683807252c5e0806dceda6852fc",
         "manifest.json": "6c60ebfe009184c166cb47680dd0036ce69bb68985fa6ca494e71bc5aa713d63"
       }
+    },
+    {
+      "id": "xptiantang",
+      "name": "XP天堂",
+      "version": "1.0.2",
+      "description": "XP天堂：最新/热门/主题分类/搜索/播放",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/xptiantang",
+      "sha256": {
+        "main.js": "6862bbf55c47289b0a561b7b82d4615cbbe2257c4c4f3121d885d0fd1cec39b5",
+        "manifest.json": "f7a9eaece71ea279f5eb0b009aa275c85bea0f53ff61131cc38829b2b851c006"
+      }
     }
   ]
 }
