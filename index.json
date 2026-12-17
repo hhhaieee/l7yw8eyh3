@@ -1,5 +1,9 @@
 {
   "format": 1,
+  "visibility": {
+    "normal": false,
+    "adult": true
+  },
   "modules": [
     {
       "id": "fanqe",
@@ -9,11 +13,12 @@
       "api": 1,
       "adult": false,
       "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/fanqe",
       "sha256": {
-        "manifest.json": "0bc4b3506c9d12d00ec427f4c518dba4fd199a78f5ecaa6d310e950465677ff2",
-        "main.js": "65136af35ba8b4fd165d774a336a4b30c5d87a21aba3a5cc029bbacd5c3c7dd2"
-      },
-      "path": "modules/fanqe"
+        "main.js": "65136af35ba8b4fd165d774a336a4b30c5d87a21aba3a5cc029bbacd5c3c7dd2",
+        "manifest.json": "0bc4b3506c9d12d00ec427f4c518dba4fd199a78f5ecaa6d310e950465677ff2"
+      }
     },
     {
       "id": "qqys",
@@ -23,11 +28,12 @@
       "api": 1,
       "adult": false,
       "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/qqys",
       "sha256": {
-        "manifest.json": "0a3c2d53a66d2752abce9ccb4cd4bf0881a64c9a2ddcf7053870632868afef0c",
-        "main.js": "29bc52572ba8abb14be7f37d2e2a2941f2a533142c550dfef2a20cc0c8a23023"
-      },
-      "path": "modules/qqys"
+        "main.js": "29bc52572ba8abb14be7f37d2e2a2941f2a533142c550dfef2a20cc0c8a23023",
+        "manifest.json": "0a3c2d53a66d2752abce9ccb4cd4bf0881a64c9a2ddcf7053870632868afef0c"
+      }
     },
     {
       "id": "chengguo",
@@ -37,11 +43,12 @@
       "api": 1,
       "adult": true,
       "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/chengguo",
       "sha256": {
-        "manifest.json": "ebdb37d53e16287494e7e1cd16d1a071c0c0adb4213e9f8e2c5b7b12a9c9ea1b",
-        "main.js": "c9d414ac3fc699222a3f6506f2eec5ff2b375ddf9674cc14dea8b929e2cfdc67"
-      },
-      "path": "modules/chengguo"
+        "main.js": "c9d414ac3fc699222a3f6506f2eec5ff2b375ddf9674cc14dea8b929e2cfdc67",
+        "manifest.json": "ebdb37d53e16287494e7e1cd16d1a071c0c0adb4213e9f8e2c5b7b12a9c9ea1b"
+      }
     },
     {
       "id": "missav",
@@ -51,11 +58,12 @@
       "api": 1,
       "adult": true,
       "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/missav",
       "sha256": {
-        "manifest.json": "02dea090a1c55edb32f48227026c43c43819e5a2c38c7a245416e1d3e306cd40",
-        "main.js": "355cb1f3593107be32eb9fb35f47dd79e5ab0a1a0d6e51a71b9f4869a9b1bb4f"
-      },
-      "path": "modules/missav"
+        "main.js": "355cb1f3593107be32eb9fb35f47dd79e5ab0a1a0d6e51a71b9f4869a9b1bb4f",
+        "manifest.json": "02dea090a1c55edb32f48227026c43c43819e5a2c38c7a245416e1d3e306cd40"
+      }
     },
     {
       "id": "javdb",
@@ -65,11 +73,12 @@
       "api": 1,
       "adult": true,
       "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/javdb",
       "sha256": {
-        "manifest.json": "4ababf448218f9e6e2b8b450981cc57bc380ca634ffbfdc8f271adcf72584c87",
-        "main.js": "eab6ba6282c0dffbc042b121fa5fa3713551678761be4a7d5be48d2af59d97fb"
-      },
-      "path": "modules/javdb"
+        "main.js": "eab6ba6282c0dffbc042b121fa5fa3713551678761be4a7d5be48d2af59d97fb",
+        "manifest.json": "4ababf448218f9e6e2b8b450981cc57bc380ca634ffbfdc8f271adcf72584c87"
+      }
     },
     {
       "id": "hongguo",
@@ -79,11 +88,12 @@
       "api": 1,
       "adult": false,
       "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/hongguo",
       "sha256": {
-        "manifest.json": "6485b94099c0765019b972e8abe162c6857796a7f24a517c9172eaf207d4c6b3",
-        "main.js": "ef4beae58b5c14804062e2805e364b5e48b5057a9b10cee991356d4e93318ec0"
-      },
-      "path": "modules/hongguo"
+        "main.js": "ef4beae58b5c14804062e2805e364b5e48b5057a9b10cee991356d4e93318ec0",
+        "manifest.json": "6485b94099c0765019b972e8abe162c6857796a7f24a517c9172eaf207d4c6b3"
+      }
     },
     {
       "id": "dsd",
@@ -93,11 +103,12 @@
       "api": 1,
       "adult": true,
       "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/dsd",
       "sha256": {
-        "manifest.json": "6a846bcb45bcbd3b7f96354f6c1fcd36d4e8404bfa354adeef62556d52c3bacd",
-        "main.js": "a9856f972bacb2aaf74ba4a2ef735e1822db18453d2bfbaf294022a3bec80be5"
-      },
-      "path": "modules/dsd"
+        "main.js": "a9856f972bacb2aaf74ba4a2ef735e1822db18453d2bfbaf294022a3bec80be5",
+        "manifest.json": "6a846bcb45bcbd3b7f96354f6c1fcd36d4e8404bfa354adeef62556d52c3bacd"
+      }
     },
     {
       "id": "chaoliu",
@@ -107,11 +118,12 @@
       "api": 1,
       "adult": true,
       "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/chaoliu",
       "sha256": {
-        "manifest.json": "d9fff9ddfdf4e8606dae030ea86d76944018eeb040deb3092f359dfca5ea1934",
-        "main.js": "0de256bed7c7e4470d084f44e67490b9d4f0f0e2e535af60b6602544b9798c5c"
-      },
-      "path": "modules/chaoliu"
+        "main.js": "0de256bed7c7e4470d084f44e67490b9d4f0f0e2e535af60b6602544b9798c5c",
+        "manifest.json": "d9fff9ddfdf4e8606dae030ea86d76944018eeb040deb3092f359dfca5ea1934"
+      }
     },
     {
       "id": "xingbazy",
@@ -121,11 +133,12 @@
       "api": 1,
       "adult": true,
       "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/xingbazy",
       "sha256": {
-        "manifest.json": "b3f55844d05ca47c693ba1260f28197870bd850ffb62b0c2852459b03a5749d3",
-        "main.js": "e5fe3862ecd92e042d3a2617728e96509c1965165efc485c9f7332974a43c52d"
-      },
-      "path": "modules/xingbazy"
+        "main.js": "e5fe3862ecd92e042d3a2617728e96509c1965165efc485c9f7332974a43c52d",
+        "manifest.json": "b3f55844d05ca47c693ba1260f28197870bd850ffb62b0c2852459b03a5749d3"
+      }
     },
     {
       "id": "yeshe",
@@ -135,15 +148,12 @@
       "api": 1,
       "adult": true,
       "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/yeshe",
       "sha256": {
-        "manifest.json": "3e230b9320959bb53c3dc5d75efe5ed0619bed97d18e75fd75806386d7c28899",
-        "main.js": "6a9c2fbb6d99f4512c6a1de37b0bfb8663236c3d74630382e08db53f41b9df28"
-      },
-      "path": "modules/yeshe"
+        "main.js": "6a9c2fbb6d99f4512c6a1de37b0bfb8663236c3d74630382e08db53f41b9df28",
+        "manifest.json": "3e230b9320959bb53c3dc5d75efe5ed0619bed97d18e75fd75806386d7c28899"
+      }
     }
-  ],
-  "visibility": {
-    "normal": true,
-    "adult": true
-  }
+  ]
 }
