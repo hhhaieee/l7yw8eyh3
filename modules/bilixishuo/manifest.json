@@ -1,0 +1,33 @@
+{
+  "id": "bilixishuo",
+  "name": "戲說台灣·B站",
+  "version": "1.0.3",
+  "description": "三立《戲說台灣》B站搬运源 · 分类/搜索/无限循环刷剧（两 UP 主交替） · WBI 签名取 1080P 直连流 · 412 自动清 Cookie 重试",
+  "runtime": "js",
+  "api": 1,
+  "adult": false,
+  "hosts": [
+    "api.bilibili.com",
+    "www.bilibili.com",
+    "bilibili.com",
+    "hdslb.com",
+    "i0.hdslb.com",
+    "i1.hdslb.com",
+    "i2.hdslb.com",
+    "i3.hdslb.com"
+  ],
+  "capabilities": [
+    "search",
+    "cover",
+    "metadata",
+    "recommendations",
+    "account"
+  ],
+  "aliases": [
+    "戲說台灣",
+    "戏说台湾",
+    "bilixishuo"
+  ],
+  "baseUrl": "https://www.bilibili.com",
+  "continuousFeed": true
+}
