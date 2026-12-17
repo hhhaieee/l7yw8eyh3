@@ -1,0 +1,13 @@
+{
+  "id": "qqys",
+  "name": "千千影视",
+  "version": "1.0.0",
+  "description": "千千影视，播放页地址经 base64 加转义编码，解码后取直连 m3u8",
+  "runtime": "js",
+  "api": 1,
+  "adult": false,
+  "hosts": ["www.qqys01.com", "qqys01.com"],
+  "baseUrl": "https://www.qqys01.com",
+  "capabilities": ["search"],
+  "aliases": ["千千"]
+}
