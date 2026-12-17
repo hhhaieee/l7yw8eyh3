@@ -1,0 +1,19 @@
+{
+  "id": "xptiantang",
+  "name": "XP天堂",
+  "version": "1.0.2",
+  "description": "XP天堂：最新/热门/主题分类/搜索/播放",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "nuviaqelromtazik.cc",
+    "xmbqjtwfze.cc",
+    "xpxp618.com",
+    "*.bedfpk.cn"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "baseUrl": "https://nuviaqelromtazik.cc"
+}
