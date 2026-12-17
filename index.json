@@ -289,6 +289,21 @@
         "main.js": "bead7f2c061cdf455640aa4c0d4e286cd55e778a7d63972fa948896751fc00da",
         "manifest.json": "9aa97161ab525c5f7ae853a30387af1fa23bc64fff9f7a17a284ca2fd444058c"
       }
+    },
+    {
+      "id": "lvguo",
+      "name": "绿果短剧",
+      "version": "1.0.4",
+      "description": "绿果短剧：7 分类，播放走 CDN 按集 id 直取绕开会员限制，付费剧卡片与详情均有标注",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/lvguo",
+      "sha256": {
+        "main.js": "af9bd998270d7ba5ce9015228181170417f5b7d2e6a320549c874e32c01d44bd",
+        "manifest.json": "1167bea91d4f7d02d53a15476a3d117656eceb712b6076d67cf197d0b3d3e487"
+      }
     }
   ]
 }
