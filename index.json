@@ -409,6 +409,21 @@
         "main.js": "7ce3065a3064054982bd8cc194a04d405ce02961b4cbf3d965718adb7f35cca2",
         "manifest.json": "00cfd9abfe64e9cbf3ee4cd700ec6b7f07fa545e7d96312156179d0eb821a8f3"
       }
+    },
+    {
+      "id": "gimy",
+      "name": "Gimy愛劇迷",
+      "version": "1.0.420",
+      "description": "Gimy愛劇迷（aigm.tv）：電視劇／電影／動漫／綜藝／短劇／陸韓美日台港劇／動作／喜劇／愛情／科幻／恐怖／劇情／戰爭／動畫電影／海外劇／AI漫劇共22分類、排序篩選、詳情選集與多線路 HLS 直連播放；站方 Cloudflare 會擋直連請求，可在模組卡用瀏覽器驗證",
+      "api": 1,
+      "adult": false,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/gimy",
+      "sha256": {
+        "main.js": "02a4459c4c8a5d01b007163820e885a51fb057f881604317789667f6b7748ae3",
+        "manifest.json": "8938b1893ef954593a2f2ac85878d5704d98c165551185ef3e48f0bb3267ae39"
+      }
     }
   ]
 }
