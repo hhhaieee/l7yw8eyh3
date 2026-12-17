@@ -304,6 +304,21 @@
         "main.js": "af9bd998270d7ba5ce9015228181170417f5b7d2e6a320549c874e32c01d44bd",
         "manifest.json": "1167bea91d4f7d02d53a15476a3d117656eceb712b6076d67cf197d0b3d3e487"
       }
+    },
+    {
+      "id": "jinguoduanju",
+      "name": "禁果短剧",
+      "version": "1.0.1",
+      "description": "推荐 · 分类短剧 · 在线搜索",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/jinguoduanju",
+      "sha256": {
+        "main.js": "fd8076de2f7ea6d0738ef30a2f4005e0786bb248c14285fccc8c5d68f3198371",
+        "manifest.json": "328426a570addcdd803962eee4edc9e4595ce9459807a2da8a50bfc04d675666"
+      }
     }
   ]
 }
