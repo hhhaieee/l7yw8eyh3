@@ -319,6 +319,21 @@
         "main.js": "fd8076de2f7ea6d0738ef30a2f4005e0786bb248c14285fccc8c5d68f3198371",
         "manifest.json": "328426a570addcdd803962eee4edc9e4595ce9459807a2da8a50bfc04d675666"
       }
+    },
+    {
+      "id": "ai2048",
+      "name": "2048AI短剧",
+      "version": "1.0.6",
+      "description": "2048AI短剧。v1.0.6 封面：声明 cover 能力；hr-ai 短剧封面加载失败时回退到第一集视频封面（经 image/proxy 解密）；详情页主动替换为可用封面。",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/ai2048",
+      "sha256": {
+        "main.js": "b8eb679e3a47682a7cc9166c93e9dfb256a4b2b8dd01d74cdc24dedc24e8b173",
+        "manifest.json": "92e3d7ff0875e5d9822da5bf9228557963cba2585272387f5b3826b6873e7d7e"
+      }
     }
   ]
 }
