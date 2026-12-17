@@ -529,6 +529,21 @@
         "main.js": "29bc52572ba8abb14be7f37d2e2a2941f2a533142c550dfef2a20cc0c8a23023",
         "manifest.json": "0a3c2d53a66d2752abce9ccb4cd4bf0881a64c9a2ddcf7053870632868afef0c"
       }
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐短剧",
+      "version": "1.0.318",
+      "description": "短剧 · 最新/排行榜/26 个题材分类",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/xiaotang",
+      "sha256": {
+        "main.js": "052061db6bbfc34d9f82a37d853b86a5bad14ac8932450fcccec38a953febf53",
+        "manifest.json": "afec18b71b36cc1eb17458c1ea5d95e826c0f4a205729b4788773d9d6e6765a5"
+      }
     }
   ]
 }
