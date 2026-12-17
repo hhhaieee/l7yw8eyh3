@@ -1,0 +1,56 @@
+{
+  "id": "missav",
+  "name": "MissAV.sjj",
+  "version": "1.3.5",
+  "description": "CDN 直连穿透(起播 0.15s) · 5 源自动备用 · 12 镜像切换 · 1356 类型(免梯子) · 搜索自定义排序 · 番号跨源互通 · 标题只显示纯番号(去除无码/字幕等文字) · 演员与头像 · 演员作品排序",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "*.cc",
+    "*.cfd",
+    "*.com",
+    "*.net",
+    "*.njavtv01.com",
+    "*.vcmathe.cc",
+    "*.vcsheaye.cc",
+    "*.vcwinford.cc",
+    "missav.art",
+    "missav.watch",
+    "missav01.net",
+    "njavtv01.com",
+    "thisav.pw",
+    "thisav33.com",
+    "thisav66.com",
+    "www.missav01.net",
+    "www.njavtv01.com",
+    "www.thisav.pw",
+    "www.thisav33.com",
+    "www.thisav66.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "aliases": [
+    "missav",
+    "njavtv01.com",
+    "www.njavtv01.com",
+    "missav.sjj"
+  ],
+  "hostSuffixes": [
+    ".missav.art",
+    ".missav.watch",
+    ".missav01.net",
+    ".njavtv01.com",
+    ".thisav.pw",
+    ".thisav33.com",
+    ".thisav66.com",
+    ".vcmathe.cc",
+    ".vcsheaye.cc",
+    ".vcwinford.cc"
+  ],
+  "baseUrl": "https://www.njavtv01.com",
+  "allowEmptyCatalog": true,
+  "noHostRotation": true,
+  "keepDetailEpisodes": true
+}
