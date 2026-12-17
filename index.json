@@ -364,6 +364,21 @@
         "main.js": "f150d8e85d3c00bb210b188537b9673f0ff0609f7cb3ae1816226f05cbbdce47",
         "manifest.json": "c7f595b5fa1eb014550ea359927865ba177de7c22d412a15b9d6808d246c452d"
       }
+    },
+    {
+      "id": "91baoliao",
+      "name": "91爆料·吃瓜",
+      "version": "1.0.0",
+      "description": "吃瓜图文视频 · 18 分类 · 搜索 · 发布页自动换线 · 封面解密",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/91baoliao",
+      "sha256": {
+        "main.js": "0d11cbdc6f447db2f963bf49684b17c7d4dded1547c9fe490c9af2967491c3f7",
+        "manifest.json": "d62a703283bb5f5aa6abf8953808b45141a5a5deb9e0f6814f3455a114cd4476"
+      }
     }
   ]
 }
