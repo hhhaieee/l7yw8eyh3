@@ -116,12 +116,12 @@
     {
       "id": "chaoliu",
       "name": "潮流AV",
-      "version": "1.11",
+      "version": "1.11.0",
       "description": "分类视频 · 10分区 · 搜索 · 主演阵容与演员作品 · 多分区轮转刷剧",
       "api": 1,
       "adult": true,
       "repo": "hhhaieee/lysen7g7",
-      "tag": "v1.11",
+      "tag": "v1.11.0",
       "sha256": {
         "manifest.json": "95a6ef6dff58106ff1743933731580a0d0ff791b924b798e00387279d2e50eca",
         "main.js": "0de256bed7c7e4470d084f44e67490b9d4f0f0e2e535af60b6602544b9798c5c"
