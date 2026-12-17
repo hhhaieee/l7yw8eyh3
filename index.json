@@ -379,6 +379,21 @@
         "main.js": "0d11cbdc6f447db2f963bf49684b17c7d4dded1547c9fe490c9af2967491c3f7",
         "manifest.json": "d62a703283bb5f5aa6abf8953808b45141a5a5deb9e0f6814f3455a114cd4476"
       }
+    },
+    {
+      "id": "dj91",
+      "name": "91短剧",
+      "version": "1.0.2",
+      "description": "91短剧：全自动找线（永久域+回家的路同族收割+接口验签解密）、动态分类（主题/设定/背景/标签）、VIP/金币集直连 CDN 播放；91原创/AI短剧/真人短剧，点开就播",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/dj91",
+      "sha256": {
+        "main.js": "7ce3065a3064054982bd8cc194a04d405ce02961b4cbf3d965718adb7f35cca2",
+        "manifest.json": "00cfd9abfe64e9cbf3ee4cd700ec6b7f07fa545e7d96312156179d0eb821a8f3"
+      }
     }
   ]
 }
