@@ -349,6 +349,21 @@
         "main.js": "fd1353373482fb2b3378ec00f4d9c145db2f07c8574aca08ed3a226ec88c73f7",
         "manifest.json": "a1388982a7cca58782bfb59e1c6b621a57155520753272109befab6d4b8abb3b"
       }
+    },
+    {
+      "id": "tx634",
+      "name": "634影视",
+      "version": "1.0.173",
+      "description": "634.tv 成人影視：25 分區、排序篩選、搜尋聯想、多線路按碼率擇優播放",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/tx634",
+      "sha256": {
+        "main.js": "f150d8e85d3c00bb210b188537b9673f0ff0609f7cb3ae1816226f05cbbdce47",
+        "manifest.json": "c7f595b5fa1eb014550ea359927865ba177de7c22d412a15b9d6808d246c452d"
+      }
     }
   ]
 }
