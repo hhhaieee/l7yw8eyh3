@@ -559,6 +559,21 @@
         "main.js": "9738cf1571547e4d018d2e55231daf970226614b6b9aaacf0fbaf000719b0e58",
         "manifest.json": "008e0a30a6bef69bcb8e891ef88e0b8a94fef2438e9aa79409e6bb760eac711b"
       }
+    },
+    {
+      "id": "bilixishuo",
+      "name": "戲說台灣·B站",
+      "version": "1.0.3",
+      "description": "三立《戲說台灣》B站搬运源 · 分类/搜索/无限循环刷剧（两 UP 主交替） · WBI 签名取 1080P 直连流 · 412 自动清 Cookie 重试",
+      "api": 1,
+      "adult": false,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/bilixishuo",
+      "sha256": {
+        "main.js": "2e8d8c5c6be08083617ee4ffa1390de7ddbd881bade5e71b5caadc66fe56ff01",
+        "manifest.json": "b7aa0b2cc1f627c9af289829cfd34e3f7b5781709b3ef8babae506e5b3061dd5"
+      }
     }
   ]
 }
