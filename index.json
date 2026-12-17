@@ -514,6 +514,21 @@
         "main.js": "33dd8316c42f3e0fb34b189c50a6414e983a4b7b4cbe05bbbc8f24d20d6bff5b",
         "manifest.json": "6a0b6e6a0876be2585a3f165d16b38209794029fa799482e283d7650117c36bf"
       }
+    },
+    {
+      "id": "qqys",
+      "name": "千千影视",
+      "version": "1.0.0",
+      "description": "千千影视，播放页地址经 base64 加转义编码，解码后取直连 m3u8",
+      "api": 1,
+      "adult": false,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/qqys",
+      "sha256": {
+        "main.js": "29bc52572ba8abb14be7f37d2e2a2941f2a533142c550dfef2a20cc0c8a23023",
+        "manifest.json": "0a3c2d53a66d2752abce9ccb4cd4bf0881a64c9a2ddcf7053870632868afef0c"
+      }
     }
   ]
 }
