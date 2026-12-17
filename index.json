@@ -42,6 +42,62 @@
         "manifest.json": "0a3c2d53a66d2752abce9ccb4cd4bf0881a64c9a2ddcf7053870632868afef0c",
         "main.js": "29bc52572ba8abb14be7f37d2e2a2941f2a533142c550dfef2a20cc0c8a23023"
       }
+    },
+    {
+      "id": "chengguo",
+      "name": "橙果短剧",
+      "version": "1.0.3",
+      "description": "橙果短剧：Nuxt 直出 + AES-128 HLS，真人/AI短剧/AI漫剧/AI魔改/原创，新增推荐刷剧多题材轮转（交错去重、持续供给、不刷真人剧）",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/r9j50qox",
+      "tag": "v1.0.3",
+      "sha256": {
+        "manifest.json": "ebdb37d53e16287494e7e1cd16d1a071c0c0adb4213e9f8e2c5b7b12a9c9ea1b",
+        "main.js": "c9d414ac3fc699222a3f6506f2eec5ff2b375ddf9674cc14dea8b929e2cfdc67"
+      }
+    },
+    {
+      "id": "missav",
+      "name": "MissAV.sjj",
+      "version": "1.3.5",
+      "description": "CDN 直连穿透(起播 0.15s) · 5 源自动备用 · 12 镜像切换 · 1356 类型(免梯子) · 搜索自定义排序 · 番号跨源互通 · 标题只显示纯番号(去除无码/字幕等文字) · 演员与头像 · 演员作品排序",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/ca3by76t",
+      "tag": "v1.3.5",
+      "sha256": {
+        "manifest.json": "02dea090a1c55edb32f48227026c43c43819e5a2c38c7a245416e1d3e306cd40",
+        "main.js": "355cb1f3593107be32eb9fb35f47dd79e5ab0a1a0d6e51a71b9f4869a9b1bb4f"
+      }
+    },
+    {
+      "id": "javdb",
+      "name": "JavDB",
+      "version": "2.0.19",
+      "description": "JavDB 有碼排行榜 · TOP250 · 分類瀏覽 · 詳情 · 演員作品 · 刷劇流 · 標題只顯示純番號(去除無碼/字幕等文字,支持032715_003等纯数字番号)",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/neh56vdk",
+      "tag": "v2.0.19",
+      "sha256": {
+        "manifest.json": "4ababf448218f9e6e2b8b450981cc57bc380ca634ffbfdc8f271adcf72584c87",
+        "main.js": "eab6ba6282c0dffbc042b121fa5fa3713551678761be4a7d5be48d2af59d97fb"
+      }
+    },
+    {
+      "id": "hongguo",
+      "name": "红果",
+      "version": "1.3.4",
+      "description": "短剧 · 漫剧 · AI 剧 · 听书（推荐刷剧只刷漫剧与 AI 剧，杜绝真人剧）",
+      "api": 1,
+      "adult": false,
+      "repo": "hhhaieee/owvnwoe7",
+      "tag": "v1.3.4",
+      "sha256": {
+        "manifest.json": "6485b94099c0765019b972e8abe162c6857796a7f24a517c9172eaf207d4c6b3",
+        "main.js": "ef4beae58b5c14804062e2805e364b5e48b5057a9b10cee991356d4e93318ec0"
+      }
     }
   ]
 }
