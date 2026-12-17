@@ -1,7 +1,7 @@
 {
   "format": 1,
   "visibility": {
-    "normal": false,
+    "normal": true,
     "adult": true
   },
   "modules": [
