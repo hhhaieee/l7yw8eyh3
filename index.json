@@ -8,26 +8,12 @@
       "description": "番茄酱影视，线路走站点自带的番茄播放接口换取直连地址",
       "api": 1,
       "adult": false,
-      "repo": "hhhaieee/cex5y68r6",
-      "tag": "v1.0.0",
+      "repo": "hhhaieee/l7yw8eyh3",
       "sha256": {
         "manifest.json": "0bc4b3506c9d12d00ec427f4c518dba4fd199a78f5ecaa6d310e950465677ff2",
         "main.js": "65136af35ba8b4fd165d774a336a4b30c5d87a21aba3a5cc029bbacd5c3c7dd2"
-      }
-    },
-    {
-      "id": "vipmov",
-      "name": "movtor",
-      "version": "1.0.0",
-      "description": "movtor 影视，播放地址走站点自带的 m3u8 直出接口",
-      "api": 1,
-      "adult": false,
-      "repo": "hhhaieee/phz2aqpml",
-      "tag": "v1.0.0",
-      "sha256": {
-        "manifest.json": "c8ca7ecbb575f89da76e5e3637930b21b1488198b9795ccd357f65df4281edf3",
-        "main.js": "c38e667c661d80a59f4ceb4c6d543276a2ac1c654199b29c304cecbfea5fb5f8"
-      }
+      },
+      "path": "modules/fanqe"
     },
     {
       "id": "qqys",
@@ -36,12 +22,12 @@
       "description": "千千影视，播放页地址经 base64 加转义编码，解码后取直连 m3u8",
       "api": 1,
       "adult": false,
-      "repo": "hhhaieee/wg9pcg2p8",
-      "tag": "v1.0.0",
+      "repo": "hhhaieee/l7yw8eyh3",
       "sha256": {
         "manifest.json": "0a3c2d53a66d2752abce9ccb4cd4bf0881a64c9a2ddcf7053870632868afef0c",
         "main.js": "29bc52572ba8abb14be7f37d2e2a2941f2a533142c550dfef2a20cc0c8a23023"
-      }
+      },
+      "path": "modules/qqys"
     },
     {
       "id": "chengguo",
@@ -50,12 +36,12 @@
       "description": "橙果短剧：Nuxt 直出 + AES-128 HLS，真人/AI短剧/AI漫剧/AI魔改/原创，新增推荐刷剧多题材轮转（交错去重、持续供给、不刷真人剧）",
       "api": 1,
       "adult": true,
-      "repo": "hhhaieee/r9j50qox",
-      "tag": "v1.0.3",
+      "repo": "hhhaieee/l7yw8eyh3",
       "sha256": {
         "manifest.json": "ebdb37d53e16287494e7e1cd16d1a071c0c0adb4213e9f8e2c5b7b12a9c9ea1b",
         "main.js": "c9d414ac3fc699222a3f6506f2eec5ff2b375ddf9674cc14dea8b929e2cfdc67"
-      }
+      },
+      "path": "modules/chengguo"
     },
     {
       "id": "missav",
@@ -64,12 +50,12 @@
       "description": "CDN 直连穿透(起播 0.15s) · 5 源自动备用 · 12 镜像切换 · 1356 类型(免梯子) · 搜索自定义排序 · 番号跨源互通 · 标题只显示纯番号(去除无码/字幕等文字) · 演员与头像 · 演员作品排序",
       "api": 1,
       "adult": true,
-      "repo": "hhhaieee/ca3by76t",
-      "tag": "v1.3.5",
+      "repo": "hhhaieee/l7yw8eyh3",
       "sha256": {
         "manifest.json": "02dea090a1c55edb32f48227026c43c43819e5a2c38c7a245416e1d3e306cd40",
         "main.js": "355cb1f3593107be32eb9fb35f47dd79e5ab0a1a0d6e51a71b9f4869a9b1bb4f"
-      }
+      },
+      "path": "modules/missav"
     },
     {
       "id": "javdb",
@@ -78,12 +64,12 @@
       "description": "JavDB 有碼排行榜 · TOP250 · 分類瀏覽 · 詳情 · 演員作品 · 刷劇流 · 標題只顯示純番號(去除無碼/字幕等文字,支持032715_003等纯数字番号)",
       "api": 1,
       "adult": true,
-      "repo": "hhhaieee/neh56vdk",
-      "tag": "v2.0.19",
+      "repo": "hhhaieee/l7yw8eyh3",
       "sha256": {
         "manifest.json": "4ababf448218f9e6e2b8b450981cc57bc380ca634ffbfdc8f271adcf72584c87",
         "main.js": "eab6ba6282c0dffbc042b121fa5fa3713551678761be4a7d5be48d2af59d97fb"
-      }
+      },
+      "path": "modules/javdb"
     },
     {
       "id": "hongguo",
@@ -92,12 +78,12 @@
       "description": "短剧 · 漫剧 · AI 剧 · 听书（推荐刷剧只刷漫剧与 AI 剧，杜绝真人剧）",
       "api": 1,
       "adult": false,
-      "repo": "hhhaieee/owvnwoe7",
-      "tag": "v1.3.4",
+      "repo": "hhhaieee/l7yw8eyh3",
       "sha256": {
         "manifest.json": "6485b94099c0765019b972e8abe162c6857796a7f24a517c9172eaf207d4c6b3",
         "main.js": "ef4beae58b5c14804062e2805e364b5e48b5057a9b10cee991356d4e93318ec0"
-      }
+      },
+      "path": "modules/hongguo"
     },
     {
       "id": "dsd",
@@ -106,12 +92,12 @@
       "description": "分类视频 · 在线搜索 · 主演阵容与演员作品（按演员名搜索，含头像回退）",
       "api": 1,
       "adult": true,
-      "repo": "hhhaieee/wcruosln",
-      "tag": "v1.0.397",
+      "repo": "hhhaieee/l7yw8eyh3",
       "sha256": {
         "manifest.json": "6a846bcb45bcbd3b7f96354f6c1fcd36d4e8404bfa354adeef62556d52c3bacd",
         "main.js": "a9856f972bacb2aaf74ba4a2ef735e1822db18453d2bfbaf294022a3bec80be5"
-      }
+      },
+      "path": "modules/dsd"
     },
     {
       "id": "chaoliu",
@@ -120,12 +106,12 @@
       "description": "分类视频 · 10分区 · 搜索 · 主演阵容与演员作品 · 多分区轮转刷剧",
       "api": 1,
       "adult": true,
-      "repo": "hhhaieee/lysen7g7",
-      "tag": "v1.11.0",
+      "repo": "hhhaieee/l7yw8eyh3",
       "sha256": {
         "manifest.json": "d9fff9ddfdf4e8606dae030ea86d76944018eeb040deb3092f359dfca5ea1934",
         "main.js": "0de256bed7c7e4470d084f44e67490b9d4f0f0e2e535af60b6602544b9798c5c"
-      }
+      },
+      "path": "modules/chaoliu"
     },
     {
       "id": "xingbazy",
@@ -134,12 +120,12 @@
       "description": "MacCMS资源 · 列表/详情/搜索 · 主演阵容与演员作品 · 沉浸刷剧",
       "api": 1,
       "adult": true,
-      "repo": "hhhaieee/zzgqnqdm",
-      "tag": "v1.0.445",
+      "repo": "hhhaieee/l7yw8eyh3",
       "sha256": {
         "manifest.json": "b3f55844d05ca47c693ba1260f28197870bd850ffb62b0c2852459b03a5749d3",
         "main.js": "e5fe3862ecd92e042d3a2617728e96509c1965165efc485c9f7332974a43c52d"
-      }
+      },
+      "path": "modules/xingbazy"
     },
     {
       "id": "yeshe",
@@ -148,12 +134,16 @@
       "description": "短剧/AV · 分类浏览 · 搜索 · 主演阵容与演员作品 · 多题材轮转刷剧",
       "api": 1,
       "adult": true,
-      "repo": "hhhaieee/l5nemppw",
-      "tag": "v1.0.401",
+      "repo": "hhhaieee/l7yw8eyh3",
       "sha256": {
         "manifest.json": "3e230b9320959bb53c3dc5d75efe5ed0619bed97d18e75fd75806386d7c28899",
         "main.js": "6a9c2fbb6d99f4512c6a1de37b0bfb8663236c3d74630382e08db53f41b9df28"
-      }
+      },
+      "path": "modules/yeshe"
     }
-  ]
+  ],
+  "visibility": {
+    "normal": true,
+    "adult": true
+  }
 }
