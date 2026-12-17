@@ -334,6 +334,21 @@
         "main.js": "b8eb679e3a47682a7cc9166c93e9dfb256a4b2b8dd01d74cdc24dedc24e8b173",
         "manifest.json": "92e3d7ff0875e5d9822da5bf9228557963cba2585272387f5b3826b6873e7d7e"
       }
+    },
+    {
+      "id": "4kvm",
+      "name": "4K影视",
+      "version": "1.0.0",
+      "description": "4K影视：4K 电影、电视剧、动漫、综艺，分类、搜索、详情与播放（由 WeBox 模块移植，WASM 播放签名已用纯 JS 重写）",
+      "api": 1,
+      "adult": false,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/4kvm",
+      "sha256": {
+        "main.js": "fd1353373482fb2b3378ec00f4d9c145db2f07c8574aca08ed3a226ec88c73f7",
+        "manifest.json": "a1388982a7cca58782bfb59e1c6b621a57155520753272109befab6d4b8abb3b"
+      }
     }
   ]
 }
