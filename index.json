@@ -199,6 +199,21 @@
         "main.js": "5f59ad4e21da7d272ee1efd76fd21e18b9f640524006325a35f5d437147b75a1",
         "manifest.json": "a5ea87f19137fdb4d770d249faae97dcda48b4c320ade9b59658b69f680897af"
       }
+    },
+    {
+      "id": "huangdou",
+      "name": "黄豆",
+      "version": "1.0.0",
+      "description": "精选短剧",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/huangdou",
+      "sha256": {
+        "main.js": "c1c0aa9d54e1825acfd4411b58e634d58e131a1f0a7266df6d52fce7324aac26",
+        "manifest.json": "d58c2a7f69b764ebfef265cdd3693a5fd96b261c3938ad6c040d233bd27605d1"
+      }
     }
   ]
 }
