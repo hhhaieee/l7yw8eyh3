@@ -354,6 +354,8 @@ function parseList(html, base) {
     if (!tm) tm = seg.match(/<h3[^>]*>([\s\S]{1,400}?)<\/h3>/i);
     if (tm) title = unesc(tm[1]);
     if (!title) title = m[3].replace(/-/g, ' ');
+    var lcode = String(m[3] || '').toUpperCase();
+    if (/^[A-Z]{2,}[A-Z0-9]*-?\d{2,}$/.test(lcode) && title.indexOf(lcode) < 0) title = lcode + ' ' + title;
     var cover = '';
     var imgTag = seg.match(/<img[^>]*>/i);
     if (imgTag) {
@@ -374,7 +376,10 @@ function parseList(html, base) {
       var id2 = mm[1] + '_content/' + mm[2] + '/' + mm[3];
       if (seen[id2]) continue;
       seen[id2] = 1;
-      out.push({ sourceId: id2, title: unesc(mm[4]) || mm[3].replace(/-/g, ' '), cover: '' });
+      var ltitle = unesc(mm[4]) || mm[3].replace(/-/g, ' ');
+      var lcode2 = String(mm[3] || '').toUpperCase();
+      if (/^[A-Z]{2,}[A-Z0-9]*-?\d{2,}$/.test(lcode2) && ltitle.indexOf(lcode2) < 0) ltitle = lcode2 + ' ' + ltitle;
+      out.push({ sourceId: id2, title: ltitle, cover: '' });
     }
   }
   return out;
@@ -892,13 +897,26 @@ function __pxActresses(sourceId) {
         if (t && !/女優|主演|演員|演员/.test(t)) names = names.concat(__pxNames(t));
       }
     }
-    // 兜底：ld+json 的 keywords（逗号分隔，混在里面的番号要剔除）
+    // 兜底：ld+json 的 keywords（逗号分隔，番号与「中字」等标记词都要剔除）
     if (!names.length) {
       var ld = ldJson(html);
       var kws = __pxNames(String(ld.keywords || ''));
       for (var ki = 0; ki < kws.length; ki++) {
-        if (/^[A-Z]{2,}[A-Z0-9]*-?\d{2,}/i.test(kws[ki])) continue;
-        names.push(kws[ki]);
+        var kw = kws[ki];
+        if (/^[A-Z]{2,}[A-Z0-9]*-?\d{2,}/i.test(kw)) continue; // 番号
+        if (CAST_NOISE_RE.test(kw)) continue;                  // 中字/字幕等标记词不是演员
+        names.push(kw);
+      }
+      // keywords 只剩标记词时，从 description 末尾「…,女优,女优」兜底取重复人名
+      if (!names.length) {
+        var dparts = String(ld.description || '').split(/[,，]/);
+        for (var di = dparts.length - 1; di > 0 && !names.length; di--) {
+          var cand = dparts[di].trim();
+          if (!cand || CAST_NOISE_RE.test(cand)) continue;
+          if (/^[A-Z]{2,}[A-Z0-9]*-?\d{2,}/i.test(cand)) continue;
+          if (Array.from(cand).length < 2 || Array.from(cand).length > 20) continue;
+          if (dparts[di - 1].trim() === cand) names.push(cand);
+        }
       }
     }
     var items = [], seen = {};
@@ -1037,14 +1055,23 @@ module.exports = {
       var km = String(ld.keywords || '').match(/([A-Z]{2,}[A-Z0-9]*-\d{2,})/i);
       if (km) code = km[1].toUpperCase();
     }
+    if (!code) {
+      var sm = decodeURIComponent(sid.split('/').pop()).toUpperCase().replace(/\.HTML$/, '');
+      if (/^[A-Z]{2,}[A-Z0-9]*-?\d{2,}$/.test(sm)) code = sm;
+    }
+    // 番号作为标题前缀（纯文本，不用方括号，避免宿主把它误当演员）
+    var rawTitle = title;
+    if (code && title.indexOf(code) < 0) title = code + ' ' + title;
 
     var lines = parseLines(html);
     var pageUrl = base + '/zh/' + sid + '.html';
 
     var intro = [];
-    var desc = stripNoiseTokens(unesc(ld.description || ''));
-    // 站方 description 常是「番號,标题,女优」的拼串，标题重复就不必再贴一遍
-    var dup = desc && title && desc.indexOf(title.slice(0, Math.min(14, title.length))) >= 0;
+    var desc = stripNoiseTokens(stripNoiseBrackets(unesc(ld.description || '')));
+    // 站方 description 常是「番号,标题,女优」拼串；番号已单列 remarks，简介开头剥掉
+    desc = desc.replace(/^\s*[A-Z]{2,}[A-Z0-9]*-?\d{2,}\s*[,，、:：]?\s*/i, '');
+    // 标题重复就不必再贴一遍
+    var dup = desc && rawTitle && desc.indexOf(rawTitle.slice(0, Math.min(14, rawTitle.length))) >= 0;
     if (desc && !dup) intro.push(desc);
     if (!intro.length) intro.push(title);
     var date = String(ld.uploadDate || '');
