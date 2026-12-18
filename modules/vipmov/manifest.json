@@ -1,0 +1,12 @@
+{
+  "id": "vipmov",
+  "name": "movtor",
+  "version": "1.0.0",
+  "description": "movtor 影视，播放地址走站点自带的 m3u8 直出接口",
+  "runtime": "js",
+  "api": 1,
+  "adult": false,
+  "hosts": ["vipmov.cc", "www.vipmov.cc"],
+  "baseUrl": "https://vipmov.cc",
+  "aliases": ["维普影视"]
+}
