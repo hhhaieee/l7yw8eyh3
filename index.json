@@ -634,6 +634,21 @@
         "main.js": "cc4e6ac20bb16b391f9d8caf69bc24f50e1ec17912ac160b5414920f4e03bb2a",
         "manifest.json": "feece36f8329aaa895b77bfe7a4faba34f4145651ad3eabdc4b0443bf622831a"
       }
+    },
+    {
+      "id": "guoguo",
+      "name": "果果短剧",
+      "version": "1.0.320",
+      "description": "短剧/电影/电视剧/动漫 · 多线路选集",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/guoguo",
+      "sha256": {
+        "main.js": "44513e8cd0319ca11e962b8de1b0ddc92c247458c6cb037a938ece610fd45891",
+        "manifest.json": "196d800b35649a51aec1cced8434adeb65a7472ce5fafd976ca286174a8ecee5"
+      }
     }
   ]
 }
