@@ -589,6 +589,21 @@
         "main.js": "0a382d99b4d3864c798c68b23074bfb6c72d36c4ba00da1fc60bb872d5105ae3",
         "manifest.json": "da66e47483120a27a499b5927c6af6d75018bf7189420f8057a570d9e298bcad"
       }
+    },
+    {
+      "id": "chaoliu",
+      "name": "潮流AV",
+      "version": "1.11.2",
+      "description": "潮流AV（18AV 家族）· 10 个分区 · 搜索 · 主演阵容与演员作品（按演员名搜索）· 多分区轮转沉浸刷剧 · 详情页现取 HLS，15 个镜像域名自动切换",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/chaoliu",
+      "sha256": {
+        "main.js": "2d63ba972a1dfe4846ab83a1f6bbd92574ce40aab62a25faf15342d796910fae",
+        "manifest.json": "d85d8f991ecb7c2121c8e11429436afbe3b4513e06dc1c59ff1bde51e0ae911d"
+      }
     }
   ]
 }
