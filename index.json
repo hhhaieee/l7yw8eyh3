@@ -248,7 +248,7 @@
     {
       "id": "sorani",
       "name": "青空",
-      "version": "1.0.264",
+      "version": "1.0.265",
       "description": "番剧 · 剧场动画 · 特摄",
       "api": 1,
       "adult": false,
@@ -256,8 +256,8 @@
       "tag": "",
       "path": "modules/sorani",
       "sha256": {
-        "main.js": "3e7ee35d2fe637f3724de0272ecc7b14f6dd9da375b2c934cd67f9fe8743ce95",
-        "manifest.json": "d7ce13e6ec95901ee7b43319682efa09a3df029fef163ae1e7ad5f47c6f8171f"
+        "main.js": "dc4e4439ce05713ee549eabbc5c374ab130e392d61944e48bee1df89cd4b7a88",
+        "manifest.json": "97ed8d89cc124bdbc937b9068c45f5c10dd6751bd5c6e530ab41c96cbe5d5387"
       }
     },
     {
