@@ -649,6 +649,21 @@
         "main.js": "44513e8cd0319ca11e962b8de1b0ddc92c247458c6cb037a938ece610fd45891",
         "manifest.json": "196d800b35649a51aec1cced8434adeb65a7472ce5fafd976ca286174a8ecee5"
       }
+    },
+    {
+      "id": "vipmov",
+      "name": "movtor",
+      "version": "1.0.0",
+      "description": "movtor 影视，播放地址走站点自带的 m3u8 直出接口",
+      "api": 1,
+      "adult": false,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/vipmov",
+      "sha256": {
+        "main.js": "c38e667c661d80a59f4ceb4c6d543276a2ac1c654199b29c304cecbfea5fb5f8",
+        "manifest.json": "c8ca7ecbb575f89da76e5e3637930b21b1488198b9795ccd357f65df4281edf3"
+      }
     }
   ]
 }
