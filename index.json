@@ -619,6 +619,21 @@
         "main.js": "9975449cc26fad11e0efe558924c9a36c2c859a904329ac0a10229ec7fde11ea",
         "manifest.json": "cc5cf64542a33645af8af2a8b978a7fa3c4617c12c246b70acba716da90c12ac"
       }
+    },
+    {
+      "id": "kankanji",
+      "name": "看看记",
+      "version": "1.0.4",
+      "description": "看看记（发布页 kankanji.vip 自动获取最新地址：pro/cc/fun/me 线路池单线复用、失败切换、发布页兜底、同族域名收割、CDN 自学习）。电影/剧集/综艺/动漫分类、今日更新、热榜、搜索、选集播放。站点自建 robot.php 人机校验，模块内自动过盾；播放地址经 kkjplay/api.php + 自定义字符表解码得到 m3u8/mp4 直链。",
+      "api": 1,
+      "adult": false,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/kankanji",
+      "sha256": {
+        "main.js": "cc4e6ac20bb16b391f9d8caf69bc24f50e1ec17912ac160b5414920f4e03bb2a",
+        "manifest.json": "feece36f8329aaa895b77bfe7a4faba34f4145651ad3eabdc4b0443bf622831a"
+      }
     }
   ]
 }
