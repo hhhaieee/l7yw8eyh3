@@ -604,6 +604,21 @@
         "main.js": "2d63ba972a1dfe4846ab83a1f6bbd92574ce40aab62a25faf15342d796910fae",
         "manifest.json": "d85d8f991ecb7c2121c8e11429436afbe3b4513e06dc1c59ff1bde51e0ae911d"
       }
+    },
+    {
+      "id": "yeguo",
+      "name": "野果",
+      "version": "1.7.0",
+      "description": "分类短剧 · 在线搜索 · 跟随永久域名更新线路 · 裸域名兼容 · 自动优选最快线路（探针保守化防风控；中转新后缀自动识别并验签，兜底不漏；过滤首页广告链，冷启动不再被垃圾外链卡死）",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/yeguo",
+      "sha256": {
+        "main.js": "9975449cc26fad11e0efe558924c9a36c2c859a904329ac0a10229ec7fde11ea",
+        "manifest.json": "cc5cf64542a33645af8af2a8b978a7fa3c4617c12c246b70acba716da90c12ac"
+      }
     }
   ]
 }
