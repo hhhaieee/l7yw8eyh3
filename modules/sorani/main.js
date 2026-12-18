@@ -584,7 +584,9 @@ function renew(rejected) {
 
 function accountStatus() {
   const session = host.exclusive(loadSession);
-  return { loggedIn: session.refreshToken !== "", name: session.name };
+  // 声明滑块验证码：宿主据此弹出滑块验证界面，并在登录时携带 captchaId/track。
+  // 缺失时宿主按普通表单登录，模块收不到验证码数据而报「安全验证数据无效」。
+  return { loggedIn: session.refreshToken !== "", name: session.name, captcha: "slider" };
 }
 
 function captcha() {
