@@ -664,6 +664,21 @@
         "main.js": "6625eee4c3ee65f3a69ea9ebd1b1ac36e12bc9749c188ba96708ada77f6c0981",
         "manifest.json": "398ab670d6740e56eb4b7bb8f3b2c9d6eedd40970bf053b0a9c51cbda74273c9"
       }
+    },
+    {
+      "id": "idj-ffv1",
+      "name": "星空影院",
+      "version": "1.0.465",
+      "description": "星空影院（www.ffv1.com）。分类与原 py 1:1：电视剧、电影、综艺、动漫。HTML 正则解析列表/详情/搜索，播放页现取 m3u8/mp4 直链。由内置 py 蜘蛛改写。1.0.451：加类别筛选 filters（各分类子分类路径段）、详情演员 cast、集数纯数字标题、封面 portrait。1.0.460：修详情多线路集数重复——同一集在各线路各出现一次导致总集数虚增（如 55 集变 220 集），现按集数标题去重只保留首次出现的线路。",
+      "api": 1,
+      "adult": false,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/idj-ffv1",
+      "sha256": {
+        "main.js": "f8e315b04bf359e608cea423b175634c106943bbd799066ed1147096ccdcb2d9",
+        "manifest.json": "6994e6f8bfc19eaf4fcd2c4e3cbce2b4bc6b8be2af47baeca6dba82ab82b956e"
+      }
     }
   ]
 }
