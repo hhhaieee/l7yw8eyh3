@@ -619,6 +619,21 @@
         "main.js": "9ddc5300e7c03f1b29accc2f3ee6d3e67c7a1a06c2466a5181a87bee94b58e65",
         "manifest.json": "9bff5bfb811ba337ce248751369c1ce448a50c4bf49fb0b2fe7195ea6c8c1723"
       }
+    },
+    {
+      "id": "lvmao",
+      "name": "Lvmao影院",
+      "version": "1.0.2",
+      "description": "Lvmao影院：最新/大陆/日韩/欧美/动画/三级及43个标签分类，在线搜索，详情页直取 m3u8（mp4 备用）。由阅读 RSS 订阅源转换，入口域名自动跟随重定向到当前线路。",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/lvmao",
+      "sha256": {
+        "main.js": "e5930ea25c1109643a7e7327185f92f152df24ef763ea39b8c09a220058af7a1",
+        "manifest.json": "55fb1bd7c7ed6a362a4453af258be4f24bc3b78d91da5eec5cc99e9f118c4ea8"
+      }
     }
   ]
 }
