@@ -724,6 +724,21 @@
         "main.js": "6c34730693149d947162c68eeb4458e7f849bd3c8bb5db5fd891d61e84a184fe",
         "manifest.json": "a7a6d63857ee6f95a26622fc52cfa1776dd4b935a129fa8ac374ce7f1a4e8a44"
       }
+    },
+    {
+      "id": "djjh",
+      "name": "短剧聚合",
+      "version": "1.0.4",
+      "description": "短剧聚合（橙子+禁果双站），由影视仓采集脚本移植",
+      "api": 1,
+      "adult": false,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/djjh",
+      "sha256": {
+        "main.js": "6ae2cf7603997921e4d93b6a23e9d6fd55d948167bc991d5c88e204995ec3273",
+        "manifest.json": "ab590410b5540d56f4d584ee0900b10a1f97f58ccc88c3f033701fcb482c9eb0"
+      }
     }
   ]
 }
