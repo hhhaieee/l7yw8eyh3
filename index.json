@@ -574,6 +574,21 @@
         "main.js": "fd8e1be8cb732e011b16e51d7c809ded01f9289bcf5336ac2242c7e7068a94c8",
         "manifest.json": "77f652e8d1e76825839f9c0a5fd7ec9022c6452f7851944d84b94c8bb857db05"
       }
+    },
+    {
+      "id": "hanime1",
+      "name": "Hanime1",
+      "version": "1.0.134",
+      "description": "分类视频 · 在线搜索 · 多清晰度 · 日本 IP 无法访问",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/hanime1",
+      "sha256": {
+        "main.js": "33d9ee8ec5c468a5c976161b0e7d86447d0d2ed9a1423e60f91fb2d134519026",
+        "manifest.json": "602d60d1ed155ca6835d17ba8d39666337cb5e8abc160334776f0fecce6d4cb3"
+      }
     }
   ]
 }
