@@ -1,12 +1,44 @@
 {
   "id": "yeguo",
   "name": "野果",
-  "version": "1.7.0",
-  "description": "分类短剧 · 在线搜索 · 跟随永久域名更新线路 · 裸域名兼容 · 自动优选最快线路（探针保守化防风控；中转新后缀自动识别并验签，兜底不漏；过滤首页广告链，冷启动不再被垃圾外链卡死）",
+  "version": "1.8.5",
+  "description": "分类短剧 · 在线搜索 · 跟随永久域名更新线路 · 裸域名兼容 · 单线路复用失败自动切换（取消自动优选最快线路/探活测速，冷启动不探活；详情缓存 15 分钟重复打开秒开；中转新后缀自动识别并验签；过滤首页广告链；自动清理缓存：升级首次+每5小时清旧键残留/过期分类列表详情/失效线路记录，保留新鲜线路凭据与学到的线路）；1.8.5 中转更新 ygdj39（38 仍活作后备），线路后缀 qzbidsdw.cc/gtlazhgs.cc 未变，白名单补 ygdj39",
   "runtime": "js",
   "api": 1,
   "adult": true,
   "hosts": [
+    "cghhqca.cc",
+    "*.cghhqca.cc",
+    "fdeizvfw.cc",
+    "*.fdeizvfw.cc",
+    "www.ygdj39.com",
+    "ygdj39.com",
+    "www.ygdj38.com",
+    "ygdj38.com",
+    "gtlazhgs.cc",
+    "*.gtlazhgs.cc",
+    "qzbidsdw.cc",
+    "*.qzbidsdw.cc",
+    "*.jihhwozu.cc",
+    "jihhwozu.cc",
+    "*.qhemhxzm.cc",
+    "qhemhxzm.cc",
+    "ygdj37.com",
+    "www.ygdj37.com",
+    "ygdj36.com",
+    "www.ygdj36.com",
+    "ldlmkzcq.cc",
+    "*.ldlmkzcq.cc",
+    "biacea.cn",
+    "*.biacea.cn",
+    "orwebn.cn",
+    "*.orwebn.cn",
+    "*.jledfrav.cc",
+    "jledfrav.cc",
+    "*.sazilvyz.cc",
+    "sazilvyz.cc",
+    "ygdj35.com",
+    "www.ygdj35.com",
     "*.wgrzieey.cc",
     "*.gfbyhxcr.cc",
     "*.zqpjyyqv.cc",
@@ -73,9 +105,29 @@
     "zdqswtdh.cc"
   ],
   "capabilities": [
-    "search"
+    "search",
+    "rankings",
+    "cover"
   ],
   "aliases": [
+    "cghhqca.cc",
+    "fdeizvfw.cc",
+    "www.ygdj39.com",
+    "ygdj39.com",
+    "www.ygdj38.com",
+    "ygdj38.com",
+    "gtlazhgs.cc",
+    "qzbidsdw.cc",
+    "jledfrav.cc",
+    "www.ygdj37.com",
+    "ygdj37.com",
+    "www.ygdj36.com",
+    "ygdj36.com",
+    "jihhwozu.cc",
+    "qhemhxzm.cc",
+    "sazilvyz.cc",
+    "ygdj35.com",
+    "www.ygdj35.com",
     "wgrzieey.cc",
     "gfbyhxcr.cc",
     "zqpjyyqv.cc",
@@ -100,6 +152,14 @@
     "zdqswtdh.cc"
   ],
   "hostSuffixes": [
+    ".cghhqca.cc",
+    ".fdeizvfw.cc",
+    ".gtlazhgs.cc",
+    ".qzbidsdw.cc",
+    ".jihhwozu.cc",
+    ".qhemhxzm.cc",
+    ".jledfrav.cc",
+    ".sazilvyz.cc",
     ".zdqswtdh.cc",
     ".gfuheazt.cc",
     ".wgrzieey.cc",
@@ -125,5 +185,17 @@
   "baseUrl": "https://attract.zqpjyyqv.cc",
   "allowEmptyCatalog": true,
   "noHostRotation": true,
-  "keepDetailEpisodes": true
+  "keepDetailEpisodes": true,
+  "rankings": [
+    {
+      "id": "week",
+      "name": "周榜",
+      "description": "本周热门短剧排行"
+    },
+    {
+      "id": "month",
+      "name": "月榜",
+      "description": "本月热门短剧排行"
+    }
+  ]
 }
