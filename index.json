@@ -604,6 +604,21 @@
         "main.js": "eab3c6e713ba7afe9a993ac9c5a7005106eb2d4511a41fb8c1e098cc2d884a25",
         "manifest.json": "31f677480d2dea00574a31cd070020d4619145eb9b727266a7c6ebe068555afb"
       }
+    },
+    {
+      "id": "kanav",
+      "name": "KanAV",
+      "version": "1.0.0",
+      "description": "KanAV 成人视频 · 中文字幕/日韩/国产/动漫 · 在线搜索（成人内容）",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/kanav",
+      "sha256": {
+        "main.js": "9ddc5300e7c03f1b29accc2f3ee6d3e67c7a1a06c2466a5181a87bee94b58e65",
+        "manifest.json": "9bff5bfb811ba337ce248751369c1ce448a50c4bf49fb0b2fe7195ea6c8c1723"
+      }
     }
   ]
 }
