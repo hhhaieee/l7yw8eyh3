@@ -739,6 +739,21 @@
         "main.js": "6ae2cf7603997921e4d93b6a23e9d6fd55d948167bc991d5c88e204995ec3273",
         "manifest.json": "ab590410b5540d56f4d584ee0900b10a1f97f58ccc88c3f033701fcb482c9eb0"
       }
+    },
+    {
+      "id": "idj-feikuai",
+      "name": "飞快TV",
+      "version": "1.0.461",
+      "description": "飞快TV（feikuai.in）。分类与原 py 1:1：写死电影/剧集/综艺/动漫 4 个分类，HTML 正则解析列表/详情/搜索，播放页按原 py 多路顺序现取 m3u8/mp4 直链。1.0.450：加筛选（类型/剧情/地区/语言/年份/字母/排序）、详情演员 cast、备注 badges（HD/中字/完结等）、集名归一化为纯数字。1.0.461：修集数——多线路同集去重（冬至 180→36 集），电影单集合并为一集“正片”。",
+      "api": 1,
+      "adult": false,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/idj-feikuai",
+      "sha256": {
+        "main.js": "44973aa738d9f2bfd950163aafcc81e16db0c47dce5cbeaa158c793859c11156",
+        "manifest.json": "87a711d4200f165d1b8209ed2319b91d5aa2aba3980ef47c8ed58690b47e8c8a"
+      }
     }
   ]
 }
