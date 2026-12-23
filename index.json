@@ -709,6 +709,21 @@
         "main.js": "08d0292d593e28a579f1c7fd9fa3ddfe7c256dcb0e1dbb7f22148d5eae0fb64b",
         "manifest.json": "7cfc83cdcece008f9ae17b166b2847cf3a9d153bd83a6a909a9af6f2b5e6fb29"
       }
+    },
+    {
+      "id": "guazi",
+      "name": "瓜子视频",
+      "version": "1.2.0",
+      "description": "瓜子视频（瓜子TV）站源，支持分类浏览、搜索、详情与在线播放",
+      "api": 1,
+      "adult": false,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/guazi",
+      "sha256": {
+        "main.js": "aaf21f6b65b5861260bd47bfcc3a8ff92699052d043d22607cc2e75deedf535f",
+        "manifest.json": "4d7e0d292ffeaca16e7075248053ea2a0472cfe4eb4b235890150125379c807d"
+      }
     }
   ]
 }
