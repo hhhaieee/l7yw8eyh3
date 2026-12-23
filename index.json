@@ -754,6 +754,21 @@
         "main.js": "44973aa738d9f2bfd950163aafcc81e16db0c47dce5cbeaa158c793859c11156",
         "manifest.json": "87a711d4200f165d1b8209ed2319b91d5aa2aba3980ef47c8ed58690b47e8c8a"
       }
+    },
+    {
+      "id": "huangtao",
+      "name": "黄桃短剧",
+      "version": "1.0.404",
+      "description": "黄桃短剧：自动发现最新可用线路（发布页 + 跳板子域），6 分类分页，搜索，POST playback 取 HLS",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/huangtao",
+      "sha256": {
+        "main.js": "4b94b6ba438adb288d5f7e85bd2b8fd1069ce5ec88c29083ea23857b61e232fe",
+        "manifest.json": "8a7b8147e6bbea42992aca6f924155c6614426d9f051323a91265ea9487e0f94"
+      }
     }
   ]
 }
