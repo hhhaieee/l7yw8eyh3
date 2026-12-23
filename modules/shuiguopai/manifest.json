@@ -1,0 +1,33 @@
+{
+ "id": "shuiguopai",
+ "name": "水果派.sjj",
+ "version": "1.0.3",
+ "description": "水果派解说视频库（最新解说 / 中文关键词搜索 / 详情播放）· 国语AV解说 · 直连播放",
+ "runtime": "js",
+ "api": 1,
+ "adult": true,
+ "hosts": [
+  "api1.f510b.info",
+  "api.f510b.info",
+  "*.f510b.info",
+  "*.zbx999.com"
+ ],
+ "hostSuffixes": [
+  ".f510b.info",
+  ".zbx999.com"
+ ],
+ "capabilities": [
+  "search"
+ ],
+ "aliases": [
+  "shuiguopai",
+  "水果派",
+  "fruitpie",
+  "sgp",
+  "水果派.sjj",
+  "水果派解说"
+ ],
+ "baseUrl": "https://api1.f510b.info",
+ "allowEmptyCatalog": true,
+ "continuousFeed": true
+}
