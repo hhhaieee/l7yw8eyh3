@@ -649,6 +649,21 @@
         "main.js": "ad227a286abf1abb21eb065ec0d8cb17bb79242b74568fbfe52afb76276bfc1a",
         "manifest.json": "51f49b4b2444b8cf4d766e058f044ffed6925e241f0ed689636f51341bece614"
       }
+    },
+    {
+      "id": "guochanheiliao",
+      "name": "国产黑料",
+      "version": "1.0.416",
+      "description": "国产黑料：分类、搜索、详情选集与播放。自动探测最新地址，分类在线抓取补缺，播放去片头广告，支持时间／人气／评分排序。",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/guochanheiliao",
+      "sha256": {
+        "main.js": "6625eee4c3ee65f3a69ea9ebd1b1ac36e12bc9749c188ba96708ada77f6c0981",
+        "manifest.json": "398ab670d6740e56eb4b7bb8f3b2c9d6eedd40970bf053b0a9c51cbda74273c9"
+      }
     }
   ]
 }
