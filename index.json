@@ -516,21 +516,6 @@
       }
     },
     {
-      "id": "yeguo",
-      "name": "野果",
-      "version": "1.7.0",
-      "description": "分类短剧 · 在线搜索 · 跟随永久域名更新线路 · 裸域名兼容 · 自动优选最快线路（探针保守化防风控；中转新后缀自动识别并验签，兜底不漏；过滤首页广告链，冷启动不再被垃圾外链卡死）",
-      "api": 1,
-      "adult": true,
-      "repo": "hhhaieee/l7yw8eyh3",
-      "tag": "",
-      "path": "modules/yeguo",
-      "sha256": {
-        "main.js": "9975449cc26fad11e0efe558924c9a36c2c859a904329ac0a10229ec7fde11ea",
-        "manifest.json": "cc5cf64542a33645af8af2a8b978a7fa3c4617c12c246b70acba716da90c12ac"
-      }
-    },
-    {
       "id": "kankanji",
       "name": "看看记",
       "version": "1.0.4",
@@ -723,6 +708,21 @@
       "sha256": {
         "main.js": "aaf21f6b65b5861260bd47bfcc3a8ff92699052d043d22607cc2e75deedf535f",
         "manifest.json": "4d7e0d292ffeaca16e7075248053ea2a0472cfe4eb4b235890150125379c807d"
+      }
+    },
+    {
+      "id": "yeguo",
+      "name": "野果",
+      "version": "1.8.5",
+      "description": "分类短剧 · 在线搜索 · 跟随永久域名更新线路 · 裸域名兼容 · 单线路复用失败自动切换（取消自动优选最快线路/探活测速，冷启动不探活；详情缓存 15 分钟重复打开秒开；中转新后缀自动识别并验签；过滤首页广告链；自动清理缓存：升级首次+每5小时清旧键残留/过期分类列表详情/失效线路记录，保留新鲜线路凭据与学到的线路）；1.8.5 中转更新 ygdj39（38 仍活作后备），线路后缀 qzbidsdw.cc/gtlazhgs.cc 未变，白名单补 ygdj39",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/yeguo",
+      "sha256": {
+        "main.js": "6c34730693149d947162c68eeb4458e7f849bd3c8bb5db5fd891d61e84a184fe",
+        "manifest.json": "a7a6d63857ee6f95a26622fc52cfa1776dd4b935a129fa8ac374ce7f1a4e8a44"
       }
     }
   ]
