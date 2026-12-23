@@ -589,6 +589,21 @@
         "main.js": "33d9ee8ec5c468a5c976161b0e7d86447d0d2ed9a1423e60f91fb2d134519026",
         "manifest.json": "602d60d1ed155ca6835d17ba8d39666337cb5e8abc160334776f0fecce6d4cb3"
       }
+    },
+    {
+      "id": "kkys",
+      "name": "KKYS",
+      "version": "1.0.282",
+      "description": "kkys20.com 可可影視模組：電影、連續劇、動漫、綜藝紀錄、短劇，含篩選、搜尋與多線路可選播放解析",
+      "api": 1,
+      "adult": false,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/kkys",
+      "sha256": {
+        "main.js": "eab3c6e713ba7afe9a993ac9c5a7005106eb2d4511a41fb8c1e098cc2d884a25",
+        "manifest.json": "31f677480d2dea00574a31cd070020d4619145eb9b727266a7c6ebe068555afb"
+      }
     }
   ]
 }
