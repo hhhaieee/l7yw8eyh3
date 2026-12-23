@@ -694,6 +694,21 @@
         "main.js": "f67cda75a4609957fdf53e4da6f8cb56834fc8056fd97cf074a1dfa109ea7659",
         "manifest.json": "fb86159735ec76f91d17af81039a84ccf982546ce6db3b549930f90b2726c141"
       }
+    },
+    {
+      "id": "shuiguopai",
+      "name": "水果派.sjj",
+      "version": "1.0.3",
+      "description": "水果派解说视频库（最新解说 / 中文关键词搜索 / 详情播放）· 国语AV解说 · 直连播放",
+      "api": 1,
+      "adult": true,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/shuiguopai",
+      "sha256": {
+        "main.js": "08d0292d593e28a579f1c7fd9fa3ddfe7c256dcb0e1dbb7f22148d5eae0fb64b",
+        "manifest.json": "7cfc83cdcece008f9ae17b166b2847cf3a9d153bd83a6a909a9af6f2b5e6fb29"
+      }
     }
   ]
 }
