@@ -679,6 +679,21 @@
         "main.js": "f8e315b04bf359e608cea423b175634c106943bbd799066ed1147096ccdcb2d9",
         "manifest.json": "6994e6f8bfc19eaf4fcd2c4e3cbce2b4bc6b8be2af47baeca6dba82ab82b956e"
       }
+    },
+    {
+      "id": "yhdm",
+      "name": "樱花动漫",
+      "version": "1.0.0",
+      "description": "日本/国产/欧美动漫 · 分类浏览 · 在线搜索",
+      "api": 1,
+      "adult": false,
+      "repo": "hhhaieee/l7yw8eyh3",
+      "tag": "",
+      "path": "modules/yhdm",
+      "sha256": {
+        "main.js": "f67cda75a4609957fdf53e4da6f8cb56834fc8056fd97cf074a1dfa109ea7659",
+        "manifest.json": "fb86159735ec76f91d17af81039a84ccf982546ce6db3b549930f90b2726c141"
+      }
     }
   ]
 }
