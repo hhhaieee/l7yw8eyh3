@@ -1,0 +1,41 @@
+{
+  "id": "lvmao",
+  "name": "Lvmao影院",
+  "version": "1.0.2",
+  "description": "Lvmao影院：最新/大陆/日韩/欧美/动画/三级及43个标签分类，在线搜索，详情页直取 m3u8（mp4 备用）。由阅读 RSS 订阅源转换，入口域名自动跟随重定向到当前线路。",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "baseUrl": "https://www.scojtb.vip",
+  "hosts": [
+    "www.scojtb.vip",
+    "scojtb.vip",
+    "*.scojtb.vip",
+    "www.z5jxmb.vip",
+    "z5jxmb.vip",
+    "*.z5jxmb.vip",
+    "*.vip",
+    "jhfduadgiyhas.com",
+    "*.jhfduadgiyhas.com",
+    "ttikkhdgtgsjuy.com",
+    "*.ttikkhdgtgsjuy.com",
+    "xiahduashujkh966.com",
+    "*.xiahduashujkh966.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true,
+  "noHostRotation": false,
+  "aliases": [
+    "Lvmao",
+    "绿帽影院",
+    "z5jxmb.vip",
+    "scojtb.vip"
+  ],
+  "hostSuffixes": [
+    ".scojtb.vip",
+    ".z5jxmb.vip",
+    ".vip"
+  ]
+}
